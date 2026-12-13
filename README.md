@@ -8,9 +8,9 @@ A one-line, Yelp-style review written by a tired wallet about its owner.
 
 ## Entry
 
-> ★☆☆☆☆ Do not visit: owner empties me at 2 a.m. for snacks, pays three subscriptions he never opens, then taps me for takeout he swore was the last.
+> ★☆☆☆☆ Avoid: owner drains me at 2 a.m. for snack runs, auto-pays three subscriptions he never opens, then taps me for takeout he swore yesterday was the last time. Would not return.
 
-Character count: 147 (limit: 199, one line)
+Character count: 181 (limit: 199, one line)
 
 ## Run
 
